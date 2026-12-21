@@ -1,0 +1,25 @@
+{
+  "job_id": "xyz789",
+  "gates": [
+    {"gate": "x",    "duration_ns": 32,  "amplitude": 0.48},
+    {"gate": "y",    "duration_ns": 38,  "amplitude": 0.52},
+    {"gate": "z",    "duration_ns": 30,  "amplitude": 0.46},
+    {"gate": "h",    "duration_ns": 42,  "amplitude": 0.61},
+    {"gate": "s",    "duration_ns": 25,  "amplitude": 0.34},
+    {"gate": "sdg",  "duration_ns": 27,  "amplitude": 0.36},
+    {"gate": "t",    "duration_ns": 24,  "amplitude": 0.29},
+    {"gate": "tdg",  "duration_ns": 26,  "amplitude": 0.31},
+    {"gate": "rx",   "duration_ns": 45,  "amplitude": 0.57},
+    {"gate": "ry",   "duration_ns": 47,  "amplitude": 0.59},
+    {"gate": "rz",   "duration_ns": 41,  "amplitude": 0.54},
+    {"gate": "sx",   "duration_ns": 29,  "amplitude": 0.40},
+    {"gate": "cx",   "duration_ns": 158, "amplitude": 0.73},
+    {"gate": "cy",   "duration_ns": 170, "amplitude": 0.77},
+    {"gate": "cz",   "duration_ns": 149, "amplitude": 0.69},
+    {"gate": "swap", "duration_ns": 210, "amplitude": 0.81},
+    {"gate": "ccx",  "duration_ns": 320, "amplitude": 0.88},
+    {"gate": "crx",  "duration_ns": 185, "amplitude": 0.74},
+    {"gate": "cry",  "duration_ns": 190, "amplitude": 0.76},
+    {"gate": "crz",  "duration_ns": 180, "amplitude": 0.72}
+  ]
+}

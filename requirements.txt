@@ -1,0 +1,22 @@
+# Python packages for the QVorSMC code.
+# Tested with Python 3.13.5 and exactly these versions; newer versions will
+# probably work, but these are the ones the published results were produced with.
+
+numpy==2.4.6
+scipy==1.16.0
+matplotlib==3.10.3
+
+# Quantum circuits and simulation (Qiskit 2.x API, SamplerV2)
+qiskit==2.4.1
+qiskit-aer==0.17.1
+
+# Only needed to run the hardware experiment on IBM Quantum (steane_leakage_hw.py --submit / --retrieve)
+qiskit-ibm-runtime==0.47.0
+
+# Building and running the verification notebook
+nbformat==5.10.4
+nbconvert==7.16.6
+ipykernel==6.29.5
+
+# Only needed for the exploratory notebook sidechannel.ipynb (not used in the manuscript)
+pandas==2.3.1
